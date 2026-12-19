@@ -8,6 +8,17 @@ Isti stil kao [PabKviz8x8Hub](https://github.com/neonknight4/PabKviz8x8Hub)
 `player` paket mogu kasnije da udju u HUB kao modul - nijedna klasa u njima ne
 zna za JavaFX.
 
+
+> **English summary.** KvizRadio is a desktop internet-radio player (Java 17, JavaFX) for our pub quiz nights: music between rounds, with a button the host can press without looking.
+>
+> - stations from the Radio Browser API, with mirror discovery and failover, search by genre / country / name, 24h cache
+> - playback through vlcj (libVLC), automatic reconnect with backoff (2s, 4s, 8s, 15s, then every 30s), fade-out
+> - current song from ICY stream metadata, or audio recognition (shazamio) for stations that don't send it
+> - favourites in groups, ad skipping, spectrum visualiser, history of played songs, keyboard shortcuts
+> - Windows installer (bundles VLC, Python and ffmpeg) and Linux `.deb`, both built by GitHub Actions from a version tag
+>
+> About 40 classes. The `radio` and `player` packages have no JavaFX dependency, so they can later move into the HUB (a private repository) as a module. The rest of this README is in Serbian.
+
 ## Sta radi
 
 - **Radio Browser API** (https://api.radio-browser.info) - mirror discovery sa
